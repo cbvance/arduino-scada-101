@@ -1,0 +1,1148 @@
+{
+  "name": "PecanFlat",
+  "tagType": "Folder",
+  "tags": [
+    {
+      "name": "RTU1",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "Heartbeat",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS4",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "Counts seconds. If it stops, the station has stopped."
+        },
+        {
+          "name": "Status",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS5",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "Status word. Bits are listed in Appendix A."
+        },
+        {
+          "name": "Alarms",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS6",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "Alarm word. Any bit set lights XA_100."
+        },
+        {
+          "name": "LT_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRF19",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "ft"
+        },
+        {
+          "name": "LT_100_Quality",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS8",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "192 good, 64 uncertain, 0 bad"
+        },
+        {
+          "name": "FT_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRF21",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "gpm"
+        },
+        {
+          "name": "FT_100_Quality",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS10",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "192 good, 64 uncertain, 0 bad"
+        },
+        {
+          "name": "P101_State",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR11",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 stopped, 1 starting, 2 running, 3 stopping, 4 fault"
+        },
+        {
+          "name": "P101_Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR12",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 none, 1 fail to start, 2 run lost, 3 fail to stop, 4 tripped"
+        },
+        {
+          "name": "P102_State",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR13",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "P102_Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR14",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "HS_100_Mode",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR15",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 off, 1 hand, 2 auto, 3 selector fault"
+        },
+        {
+          "name": "LeadPump",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR16",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "FQ_100_Total",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUI17",
+          "dataType": "Int8",
+          "readOnly": true,
+          "engUnit": "gal"
+        },
+        {
+          "name": "P101_RunSeconds",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUI23",
+          "dataType": "Int8",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "P102_RunSeconds",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUI25",
+          "dataType": "Int8",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "P101_Starts",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS27",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "P102_Starts",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS28",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "SC_101_Reference",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IR29",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "Hz",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 600,
+          "scaledLow": 0,
+          "scaledHigh": 60
+        },
+        {
+          "name": "ClientAge",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS30",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "P101_RUN",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI1",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "P102_RUN",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI2",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "LSH_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI3",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "LSL_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI4",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "HS_100_Hand",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI5",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "HS_100_Auto",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI6",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "ES_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI7",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "XA_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.DI8",
+          "dataType": "Boolean",
+          "readOnly": true
+        },
+        {
+          "name": "FaultReset",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.C1",
+          "dataType": "Boolean"
+        },
+        {
+          "name": "P101_OutOfService",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.C2",
+          "dataType": "Boolean"
+        },
+        {
+          "name": "P102_OutOfService",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.C3",
+          "dataType": "Boolean"
+        },
+        {
+          "name": "SP_LeadStart",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HR1",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 2000,
+          "scaledLow": 0,
+          "scaledHigh": 20
+        },
+        {
+          "name": "SP_LagStart",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HR2",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 2000,
+          "scaledLow": 0,
+          "scaledHigh": 20
+        },
+        {
+          "name": "SP_Stop",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HR3",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 2000,
+          "scaledLow": 0,
+          "scaledHigh": 20
+        },
+        {
+          "name": "SP_LAH_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HR4",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 2000,
+          "scaledLow": 0,
+          "scaledHigh": 20
+        },
+        {
+          "name": "SP_LAL_100",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HR5",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 2000,
+          "scaledLow": 0,
+          "scaledHigh": 20
+        },
+        {
+          "name": "SP_P101_Speed",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HR6",
+          "dataType": "Float4",
+          "engUnit": "Hz",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 600,
+          "scaledLow": 0,
+          "scaledHigh": 60
+        },
+        {
+          "name": "ClientWatch",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HRUS8",
+          "dataType": "Int4",
+          "engUnit": "s"
+        },
+        {
+          "name": "HeldWhy",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS31",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 not held, 1 after a start, 2 supply bad, 3 IL-1"
+        },
+        {
+          "name": "Starts",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS32",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "WatchdogResets",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS33",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "PowerCuts",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS34",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "StartCause",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS35",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 power on, 1 watchdog, 2 brownout, 3 reset pin, 4 unknown"
+        },
+        {
+          "name": "Bus24V",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.IRUS36",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "V",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 10,
+          "scaledLow": 0,
+          "scaledHigh": 1.0
+        },
+        {
+          "name": "IL1_Asked",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]1.HRUS9",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "Written by GW-1 every pass. Do not write it from here."
+        },
+        {
+          "name": "IL1_InForce",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]Status}, 15)",
+          "documentation": "The pumps are inhibited by IL-1 at the station."
+        }
+      ]
+    },
+    {
+      "name": "VFD101",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "Status",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]2.IRUS3",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "bit 0 ready, 1 running, 2 at speed, 3 faulted"
+        },
+        {
+          "name": "Output",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]2.IR4",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "Hz",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 600,
+          "scaledLow": 0,
+          "scaledHigh": 60
+        },
+        {
+          "name": "Current",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]2.IR5",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "A",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 1000,
+          "scaledLow": 0,
+          "scaledHigh": 100
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]2.IR6",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "Heartbeat",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]2.IRUS7",
+          "dataType": "Int4",
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "name": "RTU2",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "DeviceType",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS1",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "1002"
+        },
+        {
+          "name": "Firmware",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS2",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "MapVersion",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS3",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "Heartbeat",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS4",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "Counts seconds."
+        },
+        {
+          "name": "Status",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS5",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "bit 0 LSHH_200, bit 1 LT_200 not good"
+        },
+        {
+          "name": "Alarms",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS6",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "bit 0 LAH_200, 1 LSHH_200, 2 LAL_200, 3 LT_200 bad"
+        },
+        {
+          "name": "LT_200",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRF9",
+          "dataType": "Float4",
+          "readOnly": true,
+          "engUnit": "ft"
+        },
+        {
+          "name": "LT_200_Quality",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS8",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "192 good, 64 uncertain, 0 bad"
+        },
+        {
+          "name": "LT_200_Signal",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS11",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "mV"
+        },
+        {
+          "name": "WatchdogResets",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.IRUS12",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "SP_LAH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.HRUS1",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 100,
+          "scaledLow": 0,
+          "scaledHigh": 1.0
+        },
+        {
+          "name": "SP_LAL_200",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]3.HRUS2",
+          "dataType": "Float4",
+          "engUnit": "ft",
+          "scaleMode": "Linear",
+          "rawLow": 0,
+          "rawHigh": 100,
+          "scaledLow": 0,
+          "scaledHigh": 1.0
+        },
+        {
+          "name": "LSHH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]Status}, 0)"
+        },
+        {
+          "name": "LAH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]Alarms}, 0)"
+        }
+      ]
+    },
+    {
+      "name": "GW1",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "Heartbeat",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS4",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "UpTime",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUI5",
+          "dataType": "Int8",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "Signal",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IR7",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "dBm"
+        },
+        {
+          "name": "TcpRequests",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS8",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "SerialGood",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS10",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "SerialFailed",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS11",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "ScadaHeartbeat",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.HRUS1",
+          "dataType": "Int4",
+          "documentation": "A gateway timer script adds 1 every 2 s."
+        },
+        {
+          "name": "MapVersion",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS3",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "2 for the site firmware"
+        },
+        {
+          "name": "RTU1_Link",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS12",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 answering, 1 FAILED, 2 never heard"
+        },
+        {
+          "name": "RTU1_Age",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS13",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "VFD101_Link",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS14",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "VFD101_Age",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS15",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "RTU2_Link",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS16",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "RTU2_Age",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS17",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "IL1_State",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS18",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 clear, 1 TRIPPED, 2 tank unknown, 3 BYPASSED"
+        },
+        {
+          "name": "IL1_Trips",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS19",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "PassTime",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS20",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "ms"
+        },
+        {
+          "name": "ScadaAge",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS21",
+          "dataType": "Int4",
+          "readOnly": true,
+          "engUnit": "s"
+        },
+        {
+          "name": "AlarmsPresent",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS22",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "One bit for each alarm of GW-1."
+        },
+        {
+          "name": "AlarmsUnacked",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS23",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "CalloutState",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS24",
+          "dataType": "Int4",
+          "readOnly": true,
+          "documentation": "0 idle, 1 CALLING, 2 no dialer"
+        },
+        {
+          "name": "Callouts",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.IRUS25",
+          "dataType": "Int4",
+          "readOnly": true
+        },
+        {
+          "name": "IL1_Bypass",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.HRUS2",
+          "dataType": "Int4",
+          "documentation": "1 bypasses IL-1. An alarm for as long as it is set."
+        },
+        {
+          "name": "Acknowledge",
+          "tagType": "AtomicTag",
+          "valueSource": "opc",
+          "opcServer": "Ignition OPC UA Server",
+          "opcItemPath": "ns=1;s=[PecanGW]255.HRUS3",
+          "dataType": "Int4",
+          "documentation": "Write an alarm number, 1 to 16, or 255 for all."
+        },
+        {
+          "name": "Alarm_01_RTU1_NoAnswer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 0)"
+        },
+        {
+          "name": "Alarm_02_RTU2_NoAnswer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 1)"
+        },
+        {
+          "name": "Alarm_03_VFD101_NoAnswer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 2)"
+        },
+        {
+          "name": "Alarm_04_LSH_100",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 3)"
+        },
+        {
+          "name": "Alarm_05_LAH_100",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 4)"
+        },
+        {
+          "name": "Alarm_06_LAL_100",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 5)"
+        },
+        {
+          "name": "Alarm_07_P101_Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 6)"
+        },
+        {
+          "name": "Alarm_08_P102_Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 7)"
+        },
+        {
+          "name": "Alarm_09_FloatBackup",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 8)"
+        },
+        {
+          "name": "Alarm_10_LSHH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 9)"
+        },
+        {
+          "name": "Alarm_11_LAH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 10)"
+        },
+        {
+          "name": "Alarm_12_LT_200_Bad",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 11)"
+        },
+        {
+          "name": "Alarm_13_IL1_Inhibited",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 12)"
+        },
+        {
+          "name": "Alarm_14_IL1_Bypassed",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 13)"
+        },
+        {
+          "name": "Alarm_15_ScadaNotWatching",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 14)"
+        },
+        {
+          "name": "Alarm_16_NoDialer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsPresent}, 15)"
+        },
+        {
+          "name": "Unacked_01_RTU1_NoAnswer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 0)"
+        },
+        {
+          "name": "Unacked_02_RTU2_NoAnswer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 1)"
+        },
+        {
+          "name": "Unacked_03_VFD101_NoAnswer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 2)"
+        },
+        {
+          "name": "Unacked_04_LSH_100",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 3)"
+        },
+        {
+          "name": "Unacked_05_LAH_100",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 4)"
+        },
+        {
+          "name": "Unacked_06_LAL_100",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 5)"
+        },
+        {
+          "name": "Unacked_07_P101_Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 6)"
+        },
+        {
+          "name": "Unacked_08_P102_Fault",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 7)"
+        },
+        {
+          "name": "Unacked_09_FloatBackup",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 8)"
+        },
+        {
+          "name": "Unacked_10_LSHH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 9)"
+        },
+        {
+          "name": "Unacked_11_LAH_200",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 10)"
+        },
+        {
+          "name": "Unacked_12_LT_200_Bad",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 11)"
+        },
+        {
+          "name": "Unacked_13_IL1_Inhibited",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 12)"
+        },
+        {
+          "name": "Unacked_14_IL1_Bypassed",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 13)"
+        },
+        {
+          "name": "Unacked_15_ScadaNotWatching",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 14)"
+        },
+        {
+          "name": "Unacked_16_NoDialer",
+          "tagType": "AtomicTag",
+          "valueSource": "expr",
+          "dataType": "Boolean",
+          "expression": "getBit({[.]AlarmsUnacked}, 15)"
+        }
+      ]
+    }
+  ]
+}

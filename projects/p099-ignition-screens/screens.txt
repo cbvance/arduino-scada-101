@@ -1,0 +1,41 @@
+The screens of Pecan Flat. 101 Arduino SCADA Projects, Project 99.
+
+1 OVERVIEW        Is the site all right? One glance.
+  Wet well: LT_100 as a bar on a fixed 0 to 20 ft scale, with marks
+    at the stop, lead start, and lag start levels, and the number.
+  P-101, P-102: state as a word (STOPPED, RUNNING, FAULT), and OUT
+    OF SERVICE or HELD when they are.
+  Tank: LT_200 as a bar on a fixed 0 to 25 ft scale with a mark at
+    LAH_200, and the number.
+  IL-1: one line. CLEAR, TRIPPED, TANK UNKNOWN, or BYPASSED.
+  Links: RTU-1, RTU-2, VFD-101, each ANSWERING or SILENT with the
+    seconds since it last answered.
+  Alarm banner: the newest unacknowledged alarm, and the count.
+
+2 STATION         Everything about RTU-1.
+  Levels and flow with their quality. Pump states, fault codes, run
+  hours, starts. Mode of the selector. Setpoints, each with the
+  limits it must stay inside. Why the pumps are held, when they are.
+  Its history: starts, watchdog resets, power cuts, the 24 V bus.
+
+3 TANK            Everything about RTU-2.
+  Level with quality and the raw signal. The float. The two limits.
+
+4 ALARMS          The list of GW-1, sixteen lines.
+  State, priority, tag, text. Acknowledge one, or all.
+
+5 SYSTEM          The links and the master.
+  For each device: answering or not, good and failed counts.
+  The pass time. The network counters of GW-1. The SCADA heartbeat.
+  The callout state. The IL-1 bypass, behind a confirmation.
+
+6 TREND           LT_100 and LT_200 on one chart, pump states under
+                  them, from the history of Project 89.
+
+Rules for all six
+  Grey background. Colour only for what is abnormal.
+  A value whose device is silent shows its quality, never a number
+  that looks alive.
+  Nothing is commanded by one click. A setpoint or the bypass is
+  proposed, shown back, and confirmed.
+  The same thing is in the same place on every screen.
