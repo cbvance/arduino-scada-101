@@ -1,0 +1,18 @@
+#define SITE_NAME   "Pecan Flat GW-1"
+#define FW_NAME     "p086-alarm-summary"
+#define FW_VERSION  "1.0.0"
+// RS-485 port: Serial1. Module RO -> D0, DI -> D1, DE and RE -> D2.
+#define RS485_DE    2
+#define MB_BAUD     9600
+#define MB_MAX_REGS 125
+// The LCD backpack: SDA -> A4, SCL -> A5, VCC -> 5 V, GND -> 0 V.
+#define LCD_ADDR    0x27
+// The keypad, looking at its face, pins left to right: rows 1 to 4,
+// then columns 1 to 4. D10 to D13 are left free for the SPI bus.
+#define KEYPAD_ROWS { 3, 4, 5, 6 }
+#define KEYPAD_COLS { 7, 8, 9, A0 }
+#define ENTRY_TIMEOUT_MS 15000
+// The time server. On a plant network, one on site.
+#define NTP_SERVER  "pool.ntp.org"
+// The horn: an LED or a buzzer module, HIGH = sounding.
+#define HORN_PIN    A1
