@@ -1,0 +1,19 @@
+# acl-bench.txt - who may do what on the bench broker.
+# 101 Arduino SCADA Projects, Project 95.
+# "write" is publish. "read" is subscribe and receive.
+
+# GW-1 reports the station, and hears commands for it.
+user gw1
+topic write pecanflat/GW1/#
+topic write pecanflat/RTU1/#
+topic write pecanflat/VFD101/#
+topic read pecanflat/RTU1/set/#
+
+# An operator's screen or tool: sees everything, and may command.
+user operator
+topic read pecanflat/#
+topic write pecanflat/RTU1/set/#
+
+# A viewer: sees everything, and may change nothing.
+user viewer
+topic read pecanflat/#
