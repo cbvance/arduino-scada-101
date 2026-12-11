@@ -1,0 +1,16 @@
+# Each reader makes their own. See lib/Bench/secrets.example.h.
+secrets.h
+
+# Made by tools/make-certs.sh. Never commit keys.
+certs/
+*.key
+*.csr
+*.srl
+
+# Build output
+build/
+*.hex
+*.elf
+*.bin
+__pycache__/
+checkout-sheets.txt

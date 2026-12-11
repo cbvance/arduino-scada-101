@@ -1,0 +1,29 @@
+name: compile
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: arduino/setup-arduino-cli@v2
+
+      - name: Install the board cores
+        run: |
+          arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core install arduino:avr
+          arduino-cli core install arduino:renesas_uno
+          arduino-cli core install esp32:esp32 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli lib install SD
+
+      - name: Check that the lib/Bench copies are current
+        run: |
+          ./tools/sync-bench.sh
+          git diff --exit-code
+
+      - name: Compile every project for every board
+        run: ./tools/compile-all.sh
