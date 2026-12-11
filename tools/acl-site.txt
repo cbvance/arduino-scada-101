@@ -1,0 +1,23 @@
+# acl-site.txt - who may do what on the broker, for the finished site.
+# 101 Arduino SCADA Projects, Project 100. Use it in place of
+# acl-bench.txt: the acl_file line of mosquitto-secure.conf.
+# "write" is publish. "read" is subscribe and receive.
+
+# GW-1 says how it is and what it needs. It hears acknowledgments
+# and the dialer's heartbeat, and nothing else.
+user gw1
+topic write pecanflat/GW1/status
+topic write pecanflat/GW1/callout
+topic read pecanflat/GW1/ack
+topic read pecanflat/DIALER/beat
+
+# The dialer hears GW-1, sends its heartbeat, and passes on a
+# person's acknowledgment.
+user dialer
+topic read pecanflat/GW1/#
+topic write pecanflat/GW1/ack
+topic write pecanflat/DIALER/beat
+
+# A viewer: sees everything, and may change nothing.
+user viewer
+topic read pecanflat/#

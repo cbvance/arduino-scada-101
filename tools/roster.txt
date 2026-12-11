@@ -1,0 +1,6 @@
+# roster.txt - who is called, in order, and how long each is given
+# to answer before the next is called. Name, then minutes.
+# The bench uses fractions of a minute so that a test is short.
+maria   0.25
+deshawn 0.25
+plant-manager 0.5
