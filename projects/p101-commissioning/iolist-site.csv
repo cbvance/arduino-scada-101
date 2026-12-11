@@ -1,0 +1,17 @@
+tag,description,device,type,terminal,pin,range,test,expect
+P101_RUN,P-101 running feedback,RTU-1,DI,TB1-1,A3,24 V = running,Start P-101 in HAND,get d 0 reads 1; SCADA shows RUNNING
+P102_RUN,P-102 running feedback,RTU-1,DI,TB1-2,D3,24 V = running,Start P-102 in HAND,get d 1 reads 1; SCADA shows RUNNING
+LSH_100,Wet well high float,RTU-1,DI,TB1-3,D4,opens on high,Open the contact,get d 2 reads 1; alarm LSH-100
+LSL_100,Wet well low float,RTU-1,DI,TB1-4,D5,opens on low,Open the contact,get d 3 reads 1
+HS_100 HAND,Selector in HAND,RTU-1,DI,TB1-5,D6,closed = HAND,Turn to HAND,get d 4 reads 1; mode 1
+HS_100 AUTO,Selector in AUTO,RTU-1,DI,TB1-6,D7,closed = AUTO,Turn to AUTO,get d 5 reads 1; mode 2
+ES_100,Output power present,RTU-1,DI,-,A1,24 V = present,Press the emergency stop,get d 6 reads 0; release and reset: 1
+P101_START,P-101 start command,RTU-1,DO,TB1-13,D8,relay K1,Level above lead start in AUTO,K1 pulls in; P101_RUN follows
+P102_START,P-102 start command,RTU-1,DO,TB1-14,D9,relay K2,Level above lag start in AUTO,K2 pulls in; P102_RUN follows
+XA_100,Station alarm output,RTU-1,DO,TB1-15,D10,relay K3 held in while healthy,Open LSH_100,K3 drops out
+LT_100,Wet well level,RTU-1,AI,TB1-9,ADS ch 0,4 to 20 mA = 0 to 20 ft,Inject 4.00 / 12.00 / 20.00 mA,0.00 / 10.00 / 20.00 ft within 0.05; quality 192
+FT_100,Discharge flow,RTU-1,AI,TB1-10,ADS ch 1,4 to 20 mA = 0 to 500 gpm,Inject 4.00 / 12.00 / 20.00 mA,0 / 250 / 500 gpm within 2; quality 192
+ES_24V,24 V bus monitor,RTU-1,AI,-,A0,0 to 28.5 V,Measure the bus with a meter,pw within 0.3 V of the meter
+KH,Controller healthy relay,RTU-1,DO,-,D12,pulsed while alive,Type hang,KH drops out; station restarts
+LT_200,Tank level,RTU-2,AI,TB2-1,A0,1 to 5 V = 0 to 25 ft,Set 1.00 / 3.00 / 5.00 V,0.00 / 12.50 / 25.00 ft within 0.15; quality 192
+LSHH_200,Tank high-high float,RTU-2,DI,TB2-3,D4,opens on high,Open the contact,get d 0 reads 1; alarm LSHH-200; IL-1 trips
